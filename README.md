@@ -1,6 +1,5 @@
-Copy this into a file named **README.md**:
 
-# 🚀 AI Career Assistant
+# 🚀 AI chatbot
 
 An AI-powered Career Guidance and Resume Analysis application built with **Streamlit** and **Google Gemini 2.5 Flash**.
 
